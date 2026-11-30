@@ -17,8 +17,8 @@ jobs:
         with:
           node-version: '24.x'
           registry-url: 'https://registry.npmjs.org'
-      - name: Update npm
-        run: npm install -g npm@latest # ensure npm 11.5.1 or later
+      #- name: Update npm
+      #  run: npm install -g npm@latest # ensure npm 11.5.1 or later
       - run: npm ci
       - run: npx playwright install
       - name: Lint
