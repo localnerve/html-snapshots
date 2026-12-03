@@ -3,6 +3,9 @@ An overview of the [Breaking Changes](#breaking-changes) and [Node Support](#nod
 
 ## Breaking Changes
 
+### 7.0.0
+Puppeteer's breaking changes introduced with [Puppeteer 26](https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-core-v26.0.0)
+
 ### Introduced in v6.0.0
 #### Dropped support for Node 20
 #### Dropped support for Phantomjs
