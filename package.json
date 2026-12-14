@@ -64,7 +64,7 @@
   "dependencies": {
     "async": "3.2.6",
     "async-lock": "1.5.0",
-    "playwright": "1.65.2",
+    "playwright": "1.66.0",
     "puppeteer": "26.1.0",
     "xml2js": "0.6.2"
   },
