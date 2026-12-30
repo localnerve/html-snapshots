@@ -78,7 +78,7 @@
     "sitemap-xml": "^0.1.0"
   },
   "overrides": {
-    "minimatch": "^11.0.18"
+    "minimatch": "^11.0.31"
   },
   "license": "MIT",
   "engines": {
